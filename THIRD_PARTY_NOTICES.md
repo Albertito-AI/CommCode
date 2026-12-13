@@ -91,7 +91,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @codemirror/lang-html 6.4.11
+## @codemirror/lang-html 6.4.12
 
 Licence identifier: MIT.
 
@@ -119,7 +119,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @codemirror/lang-javascript 6.2.4
+## @codemirror/lang-javascript 6.2.5
 
 Licence identifier: MIT.
 
@@ -343,7 +343,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @esbuild/linux-x64 0.25.12
+## @esbuild/linux-x64 0.28.2
 
 Licence identifier: MIT.
 
@@ -573,7 +573,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @playwright/test 1.64.1
+## @playwright/test 1.66.0
 
 Licence identifier: Apache-2.0.
 
@@ -836,7 +836,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## esbuild 0.25.12
+## esbuild 0.28.2
 
 Licence identifier: MIT.
 
@@ -864,7 +864,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## playwright 1.64.1
+## playwright 1.66.0
 
 Licence identifier: Apache-2.0.
 
@@ -1073,7 +1073,7 @@ Apache License
    limitations under the License.
 ```
 
-## playwright-core 1.64.1
+## playwright-core 1.66.0
 
 Licence identifier: Apache-2.0.
 
@@ -1282,7 +1282,7 @@ Apache License
    limitations under the License.
 ```
 
-## prettier 3.6.2
+## prettier 3.10.2
 
 Licence identifier: MIT.
 

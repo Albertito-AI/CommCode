@@ -1,0 +1,10 @@
+{
+  "project": "CommCode",
+  "sources": [
+    "README.md",
+    "docs/VERIFICATION.md",
+    "docs/TROUBLESHOOTING.md",
+    "docs/AI_PROVIDERS.md"
+  ],
+  "sample_query": "workspace recovery"
+}
