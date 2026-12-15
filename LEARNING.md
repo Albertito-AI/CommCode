@@ -18,8 +18,8 @@ a restart.
 2. A separate rollback request checks the evidence again. In the example it
    restores the original bytes. A fresh inspection finds no interrupted task.
 
-Now read the case called *partial writes and later user edits stay untouched
-and require manual review*. The recorded task covers two paths. The README
+Now read the case called “partial writes and later user edits stay untouched
+and require manual review”. The recorded task covers two paths. The README
 contains an external edit and the expected new file is absent. The inventory
 marks the task `manual_review_required`. The attempted rollback fails, and the
 test reads back the external edit intact.
