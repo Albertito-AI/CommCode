@@ -15,6 +15,8 @@ for the measured scope and remaining stable-release gates.
 
 [![Verify CommCode](https://github.com/Albertito-AI/CommCode/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Albertito-AI/CommCode/actions/workflows/ci.yml)
 
+The [CommCode white paper](wiki/Whitepaper.md) examines when a rollback after a failed test could erase an operator’s later edits.
+
 ## Verified development path
 
 - Token-authenticated loopback API, project creation and durable local metadata.
